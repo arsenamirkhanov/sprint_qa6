@@ -1,0 +1,45 @@
+✓ Куки-баннер закрыт
+Попытка 1 выбрать станцию метро: Ленинский проспект
+✓ Станция метро выбрана с помощью стандартного клика
+Попытка 1 ввести дату доставки: 01.01.2026
+✓ Дата доставки успешно введена
+✓ Период аренды выбран: сутки
+✓ Цвет самоката выбран: black
+Попытка 1 подтвердить заказ
+✓ Модальное окно подтверждения обнаружено
+✓ Кнопка 'Да' обнаружена и доступна для клика
+✓ Заказ подтвержден с помощью JavaScript клика
+Ошибка при попытке 1: Message: 
+
+Попытка 2 подтвердить заказ
+✓ Модальное окно подтверждения обнаружено
+✓ Кнопка 'Да' обнаружена и доступна для клика
+✓ Заказ подтвержден с помощью JavaScript клика
+Ошибка при попытке 2: Message: 
+
+Попытка 3 подтвердить заказ
+✓ Модальное окно подтверждения обнаружено
+✓ Кнопка 'Да' обнаружена и доступна для клика
+✓ Заказ подтвержден с помощью JavaScript клика
+Ошибка при закрытии драйвера: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=140.0.7339.133)
+Stacktrace:
+0   chromedriver                        0x0000000104b10c20 cxxbridge1$str$ptr + 2747652
+1   chromedriver                        0x0000000104b08b20 cxxbridge1$str$ptr + 2714628
+2   chromedriver                        0x00000001046510c8 cxxbridge1$string$len + 90536
+3   chromedriver                        0x000000010462aea0 chromedriver + 143008
+4   chromedriver                        0x00000001046c06f4 cxxbridge1$string$len + 546772
+5   chromedriver                        0x00000001046d94fc cxxbridge1$string$len + 648668
+6   chromedriver                        0x000000010468c934 cxxbridge1$string$len + 334356
+7   chromedriver                        0x0000000104ad388c cxxbridge1$str$ptr + 2496880
+8   chromedriver                        0x0000000104ad6ab8 cxxbridge1$str$ptr + 2509724
+9   chromedriver                        0x0000000104ab4510 cxxbridge1$str$ptr + 2369012
+10  chromedriver                        0x0000000104ad7360 cxxbridge1$str$ptr + 2511940
+11  chromedriver                        0x0000000104aa5610 cxxbridge1$str$ptr + 2307828
+12  chromedriver                        0x0000000104af7230 cxxbridge1$str$ptr + 2642708
+13  chromedriver                        0x0000000104af73bc cxxbridge1$str$ptr + 2643104
+14  chromedriver                        0x0000000104b0876c cxxbridge1$str$ptr + 2713680
+15  libsystem_pthread.dylib             0x000000018d1d7c0c _pthread_start + 136
+16  libsystem_pthread.dylib             0x000000018d1d2b80 thread_start + 8
+

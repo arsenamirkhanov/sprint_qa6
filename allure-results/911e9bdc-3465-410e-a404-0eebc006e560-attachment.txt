@@ -1,0 +1,62 @@
+✓ Куки-баннер закрыт
+Попытка 1 выбрать станцию метро: Невский проспект
+Ошибка при попытке 1: Message: 
+Stacktrace:
+0   chromedriver                        0x0000000100e24c20 cxxbridge1$str$ptr + 2747652
+1   chromedriver                        0x0000000100e1cb20 cxxbridge1$str$ptr + 2714628
+2   chromedriver                        0x00000001009650c8 cxxbridge1$string$len + 90536
+3   chromedriver                        0x00000001009ac618 cxxbridge1$string$len + 382712
+4   chromedriver                        0x00000001009ed99c cxxbridge1$string$len + 649852
+5   chromedriver                        0x00000001009a0934 cxxbridge1$string$len + 334356
+6   chromedriver                        0x0000000100de788c cxxbridge1$str$ptr + 2496880
+7   chromedriver                        0x0000000100deaab8 cxxbridge1$str$ptr + 2509724
+8   chromedriver                        0x0000000100dc8510 cxxbridge1$str$ptr + 2369012
+9   chromedriver                        0x0000000100deb360 cxxbridge1$str$ptr + 2511940
+10  chromedriver                        0x0000000100db9610 cxxbridge1$str$ptr + 2307828
+11  chromedriver                        0x0000000100e0b230 cxxbridge1$str$ptr + 2642708
+12  chromedriver                        0x0000000100e0b3bc cxxbridge1$str$ptr + 2643104
+13  chromedriver                        0x0000000100e1c76c cxxbridge1$str$ptr + 2713680
+14  libsystem_pthread.dylib             0x000000018d1d7c0c _pthread_start + 136
+15  libsystem_pthread.dylib             0x000000018d1d2b80 thread_start + 8
+
+Попытка 2 выбрать станцию метро: Невский проспект
+Ошибка при попытке 2: Message: 
+Stacktrace:
+0   chromedriver                        0x0000000100e24c20 cxxbridge1$str$ptr + 2747652
+1   chromedriver                        0x0000000100e1cb20 cxxbridge1$str$ptr + 2714628
+2   chromedriver                        0x00000001009650c8 cxxbridge1$string$len + 90536
+3   chromedriver                        0x00000001009ac618 cxxbridge1$string$len + 382712
+4   chromedriver                        0x00000001009ed99c cxxbridge1$string$len + 649852
+5   chromedriver                        0x00000001009a0934 cxxbridge1$string$len + 334356
+6   chromedriver                        0x0000000100de788c cxxbridge1$str$ptr + 2496880
+7   chromedriver                        0x0000000100deaab8 cxxbridge1$str$ptr + 2509724
+8   chromedriver                        0x0000000100dc8510 cxxbridge1$str$ptr + 2369012
+9   chromedriver                        0x0000000100deb360 cxxbridge1$str$ptr + 2511940
+10  chromedriver                        0x0000000100db9610 cxxbridge1$str$ptr + 2307828
+11  chromedriver                        0x0000000100e0b230 cxxbridge1$str$ptr + 2642708
+12  chromedriver                        0x0000000100e0b3bc cxxbridge1$str$ptr + 2643104
+13  chromedriver                        0x0000000100e1c76c cxxbridge1$str$ptr + 2713680
+14  libsystem_pthread.dylib             0x000000018d1d7c0c _pthread_start + 136
+15  libsystem_pthread.dylib             0x000000018d1d2b80 thread_start + 8
+
+Попытка 3 выбрать станцию метро: Невский проспект
+Ошибка при попытке 3: Message: 
+Stacktrace:
+0   chromedriver                        0x0000000100e24c20 cxxbridge1$str$ptr + 2747652
+1   chromedriver                        0x0000000100e1cb20 cxxbridge1$str$ptr + 2714628
+2   chromedriver                        0x00000001009650c8 cxxbridge1$string$len + 90536
+3   chromedriver                        0x00000001009ac618 cxxbridge1$string$len + 382712
+4   chromedriver                        0x00000001009ed99c cxxbridge1$string$len + 649852
+5   chromedriver                        0x00000001009a0934 cxxbridge1$string$len + 334356
+6   chromedriver                        0x0000000100de788c cxxbridge1$str$ptr + 2496880
+7   chromedriver                        0x0000000100deaab8 cxxbridge1$str$ptr + 2509724
+8   chromedriver                        0x0000000100dc8510 cxxbridge1$str$ptr + 2369012
+9   chromedriver                        0x0000000100deb360 cxxbridge1$str$ptr + 2511940
+10  chromedriver                        0x0000000100db9610 cxxbridge1$str$ptr + 2307828
+11  chromedriver                        0x0000000100e0b230 cxxbridge1$str$ptr + 2642708
+12  chromedriver                        0x0000000100e0b3bc cxxbridge1$str$ptr + 2643104
+13  chromedriver                        0x0000000100e1c76c cxxbridge1$str$ptr + 2713680
+14  libsystem_pthread.dylib             0x000000018d1d7c0c _pthread_start + 136
+15  libsystem_pthread.dylib             0x000000018d1d2b80 thread_start + 8
+
+✓ Драйвер закрыт
