@@ -1,0 +1,20 @@
+✓ Куки-баннер закрыт
+Первый способ не сработал, пробуем альтернативный: Message: 
+Stacktrace:
+0   chromedriver                        0x0000000101064c20 cxxbridge1$str$ptr + 2747652
+1   chromedriver                        0x000000010105cb20 cxxbridge1$str$ptr + 2714628
+2   chromedriver                        0x0000000100ba50c8 cxxbridge1$string$len + 90536
+3   chromedriver                        0x0000000100bec618 cxxbridge1$string$len + 382712
+4   chromedriver                        0x0000000100c2d99c cxxbridge1$string$len + 649852
+5   chromedriver                        0x0000000100be0934 cxxbridge1$string$len + 334356
+6   chromedriver                        0x000000010102788c cxxbridge1$str$ptr + 2496880
+7   chromedriver                        0x000000010102aab8 cxxbridge1$str$ptr + 2509724
+8   chromedriver                        0x0000000101008510 cxxbridge1$str$ptr + 2369012
+9   chromedriver                        0x000000010102b360 cxxbridge1$str$ptr + 2511940
+10  chromedriver                        0x0000000100ff9610 cxxbridge1$str$ptr + 2307828
+11  chromedriver                        0x000000010104b230 cxxbridge1$str$ptr + 2642708
+12  chromedriver                        0x000000010104b3bc cxxbridge1$str$ptr + 2643104
+13  chromedriver                        0x000000010105c76c cxxbridge1$str$ptr + 2713680
+14  libsystem_pthread.dylib             0x000000018d1d7c0c _pthread_start + 136
+15  libsystem_pthread.dylib             0x000000018d1d2b80 thread_start + 8
+

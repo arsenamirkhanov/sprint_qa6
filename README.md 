@@ -1,0 +1,53 @@
+Автотесты для сервиса заказа самокатов
+
+[![Python](https://img.shields.io/badge/Python-3.8%2B-blue)](https://www.python.org/)
+[![Selenium](https://img.shields.io/badge/Selenium-4.x-green)](https://selenium-python.readthedocs.io/)
+[![Pytest](https://img.shields.io/badge/Pytest-7.x-orange)](https://docs.pytest.org/)
+[![Allure](https://img.shields.io/badge/Allure-2.x-red)](https://docs.qameta.io/allure/)
+
+Проект автотестирования веб-приложения для заказа самокатов. Тестирует раздел "Вопросы о важном" и процесс оформления заказа.
+
+Технологии
+
+- Python 3.8+
+- Selenium WebDriver 4.x
+- Pytest
+- Allure Framework
+- Page Object Pattern
+
+Клонирование и установка
+git clone <repository-url>
+cd <project-directory>
+python -m venv venv
+source venv/bin/activate  # Linux/MacOS
+# venv\Scripts\activate   # Windows
+pip install -r requirements.txt
+
+Запуск тестов
+pytest tests/ --alluredir=allure-results
+
+#Просмотр отчета
+allure serve allure-results
+
+Структура проекта:
+
+project/
+│
+├── pages/                    # Page Object классы
+│   ├── base_page.py         # Базовый класс страницы
+│   ├── main_page.py         # Главная страница
+│   └── order_page.py        # Страница оформления заказа
+│
+├── tests/                   # Тестовые сценарии
+│   ├── test_accordion.py    # Тесты для аккордеона
+│   └── test_order.py        # Тесты для оформления заказа
+│
+├── data/                    # Тестовые данные
+│   └── test_data.py         # Наборы данных для тестирования
+│
+├── utilities/               # Вспомогательные утилиты
+│   └── allure_helpers.py    # Помощники для Allure-отчетов
+│
+├── conftest.py              # Фикстуры Pytest
+├── requirements.txt         # Зависимости проекта
+└── README.md               # Документация проекта
